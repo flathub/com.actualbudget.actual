@@ -57,14 +57,14 @@ modules:
     sources:
       - type: file
         dest-filename: Actual.AppImage
-        url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-x86_64.AppImage
-        sha256: 9bac3da9ab2f921a9255cfab1ac310fb6b30c3a88648f33e5cdd4a29b0788dfd
+        url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-linux-x86_64.AppImage
+        sha256: 0c614779ce707af9103d7de8bc0eee80082bf58b27aab57ac23ea2d90cc206cd
         only-arches:
           - x86_64
 
       - type: file
         dest-filename: Actual.AppImage
-        url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-arm64.AppImage
-        sha256: 4691ccfec0eab14119cee9a85c66c0f820cf648a16a700d97f7ba44ca1fd2eb9
+        url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-linux-arm64.AppImage
+        sha256: 95bad07fde36323dbf869f26d4bd7999d24bc88f09e4fad731545196f196057f
         only-arches:
           - aarch64
